@@ -28,4 +28,4 @@ The project is an educational regression study, not a validated commercial vehic
 
 ---
 
-[Academic and research portfolio](https://github.com/thayajneh/ThaierS1)
+[Academic and research portfolio](https://github.com/thayajneh)
