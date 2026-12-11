@@ -28,4 +28,4 @@ The project is an educational regression study, not a validated commercial vehic
 
 ---
 
-[Academic and research portfolio](https://github.com/thayajneh)
+[UC Berkeley professional certificate portfolio](https://github.com/thayajneh/thayajneh/tree/main/portfolio/uc-berkeley-mlai) · [Academic and research profile](https://github.com/thayajneh)
